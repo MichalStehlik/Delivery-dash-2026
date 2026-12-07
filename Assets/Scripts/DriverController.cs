@@ -14,6 +14,11 @@ public class DriverController : MonoBehaviour
         
     }
 
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("Trigger Entered");
+    }
+
     // Update is called once per frame
     void Update()
     {
