@@ -1,4 +1,4 @@
-# Unity generated folders
+# Unity cache/build folders
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
@@ -8,7 +8,8 @@
 [Mm]emoryCaptures/
 UserSettings/
 
-# Unity generated files
+# Unity generated metadata/artifacts
+sysinfo.txt
 *.pidb
 *.booproj
 *.svd
@@ -17,13 +18,20 @@ UserSettings/
 *.opendb
 *.VC.db
 
-# IDE and editor folders/files
+# Crash reporting
+crashlytics-build.properties
+
+# Addressables generated data
+Assets/AddressableAssetsData/*/*.bin*
+Assets/StreamingAssets/aa/
+
+# Visual Studio / Rider / VS Code
 .vs/
 .vscode/
 .idea/
 *.sln.iml
 
-# Visual Studio / Rider / MonoDevelop
+# Auto-generated solution/project files
 *.csproj
 *.unityproj
 *.sln
@@ -34,16 +42,14 @@ UserSettings/
 *.pidb.meta
 *.sln.docstates
 
-# OS generated files
+# Unity package manager local cache
+Assets/AssetStoreTools*
+
+# Build outputs
+*.apk
+*.aab
+*.unitypackage
+
+# OS files
 .DS_Store
 Thumbs.db
-
-# Crash reports
-sysinfo.txt
-
-# Addressables and generated artifacts
-Assets/AddressableAssetsData/*/*.bin*
-Assets/StreamingAssets/aa/
-
-# If using generated package lock with CI reproducibility, remove this rule:
-# Packages/packages-lock.json
