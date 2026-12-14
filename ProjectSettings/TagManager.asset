@@ -7,6 +7,8 @@ TagManager:
   - Pickup
   - Package
   - Customer
+  - Booster
+  - WorldCollision
   layers:
   - Default
   - TransparentFX

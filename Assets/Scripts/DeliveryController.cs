@@ -20,12 +20,7 @@ public class DeliveryController : MonoBehaviour
             hasPackage = false;
             GetComponent<ParticleSystem>().Stop();
             Debug.Log("Package delivered");
+            Destroy(collision.gameObject);
         }
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 }

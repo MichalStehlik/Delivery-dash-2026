@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -8,15 +9,33 @@ public class DriverController : MonoBehaviour
     [SerializeField] float boostSpeed = 10f;
     [SerializeField] float regularSpeed = 5f;
 
+    [SerializeField] TMP_Text txtBoosted;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        txtBoosted.gameObject.SetActive(false);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        Debug.Log("Trigger Entered");
+        if (collision.CompareTag("Booster"))
+        {
+            Debug.Log("Booster Hit");
+            currentSpeed = boostSpeed;
+            Destroy(collision.gameObject);
+            txtBoosted.gameObject.SetActive(true);
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("WorldCollision"))
+        {
+            Debug.Log("Obstacle Hit");
+            currentSpeed = regularSpeed;
+            txtBoosted.gameObject.SetActive(false);
+        }
     }
 
     // Update is called once per frame
